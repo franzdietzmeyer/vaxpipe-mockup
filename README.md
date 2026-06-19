@@ -2,6 +2,8 @@
 
 A prototype web dashboard for CEPI's VAXPIPE vaccine design pipeline. The app walks researchers through a multi-step workflow: submitting a FASTA sequence, selecting a structure prediction engine (e.g. AlphaFold), running the VAXPIPE pipeline, and reviewing results — all in a single-page React interface.
 
+!!Please be aware that ALL data is mockup data and just serves for visualization!!
+
 ## Tech stack
 
 - [React 19](https://react.dev/) + [Vite 8](https://vite.dev/)
